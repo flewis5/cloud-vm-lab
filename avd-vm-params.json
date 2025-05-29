@@ -1,0 +1,11 @@
+{
+  "vmName": { "value": "AVD-VM01" },
+  "vmSize": { "value": "Standard_DS2_v2" },
+  "adminUsername": { "value": "localadmin" },
+  "adminPassword": { "value": "YourStrongPassword123!" },
+  "location": { "value": "uksouth" },
+  "hostpoolName": { "value": "YOUR-HOSTPOOL-NAME" },
+  "registrationToken": { "value": "YOUR-REGISTRATION-TOKEN" },
+  "vnetName": { "value": "YOUR-VNET-NAME" },
+  "subnetName": { "value": "YOUR-SUBNET-NAME" }
+}
