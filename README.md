@@ -12,6 +12,10 @@ It is written for people moving into infrastructure or cloud roles who don't get
 - Flashcards and a short quiz to check you've understood it
 - Cost and security habits built in: budgets, locked-down ports, and clean-up
 
+## Full Azure walkthrough
+
+Want more detail? Follow [Deploy a VM in Azure: Step by Step](azure-vm-step-by-step.md), a 10-step guide covering both the portal and the CLI, from resource groups and networking to secure access, troubleshooting and clean-up.
+
 ## How to use it
 
 Open `index.html` in any browser. No install needed.
