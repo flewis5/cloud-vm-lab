@@ -12,9 +12,13 @@ It is written for people moving into infrastructure or cloud roles who don't get
 - Flashcards and a short quiz to check you've understood it
 - Cost and security habits built in: budgets, locked-down ports, and clean-up
 
-## Full Azure walkthrough
+## Full step-by-step guides
 
-Want more detail? Follow [Deploy a VM in Azure: Step by Step](azure-vm-step-by-step.md), a 10-step guide covering both the portal and the CLI, from resource groups and networking to secure access, troubleshooting and clean-up.
+Want more detail? Each guide has 10 steps covering both the console and the CLI, from setup and networking to secure access, troubleshooting and clean-up.
+
+- [Deploy a VM in Azure: Step by Step](azure-vm-step-by-step.md)
+- [Deploy a VM in AWS: Step by Step](aws-vm-step-by-step.md)
+- [Deploy a VM in Google Cloud: Step by Step](gcp-vm-step-by-step.md)
 
 ## How to use it
 
