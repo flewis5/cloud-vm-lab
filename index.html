@@ -61,7 +61,7 @@ footer{text-align:center;color:var(--mute);font-size:.85rem;padding:20px}
 #guide .more button:hover{border-color:var(--brand2)}
 #guide .more b{display:block;margin-bottom:4px}
 #guide .more span{color:var(--mute);font-size:.92rem}
-@media (max-width:480px){.topnav{gap:6px;padding:8px 10px}.topnav button{padding:6px 11px;min-height:36px;font-size:.9rem}}
+@media (max-width:480px){.topnav{gap:5px;padding:8px 8px}.topnav button{padding:6px 9px;min-height:36px;font-size:.86rem}}
 .xadd .mono{font-family:var(--mono);font-size:.92em}
 .xadd .muted{color:var(--mute);font-size:14px}
 .xadd .tabs .ic{width:18px;height:18px}
@@ -151,12 +151,12 @@ footer{text-align:center;color:var(--mute);font-size:.85rem;padding:20px}
 .pdot.azure{background:var(--azure)}.pdot.gcp{background:var(--gcp)}.pdot.aws{background:var(--aws)}
 .xadd .vs-form .checks li::before{background:var(--ok)}
 .xadd .vs-form .checks li.warn::before{background:var(--warn)}
-.xadd pre{background:var(--term);color:var(--termink);border-radius:10px;padding:12px 14px;overflow-x:auto;font:13px/1.55 var(--mono);margin:8px 0;white-space:pre}
-.xadd code{font-family:var(--mono);overflow-wrap:anywhere}
-.xadd table{border-collapse:collapse;width:100%;font-size:14.5px}
-.xadd th{text-align:left;font-size:12.5px;color:var(--mute);font-weight:600;padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
-.xadd td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-@media (max-width:600px){.xadd th,.xadd td{padding:6px 5px}}
+:where(.xadd) pre{background:var(--term);color:var(--termink);border-radius:10px;padding:12px 14px;overflow-x:auto;font:13px/1.55 var(--mono);margin:8px 0;white-space:pre}
+:where(.xadd) code{font-family:var(--mono);overflow-wrap:anywhere}
+:where(.xadd) table{border-collapse:collapse;width:100%;font-size:14.5px}
+:where(.xadd) th{text-align:left;font-size:12.5px;color:var(--mute);font-weight:600;padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+:where(.xadd) td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+@media (max-width:600px){:where(.xadd) :is(th,td){padding:6px 5px}}
 :where(.xadd) :is(button,input,select,textarea){font:inherit;color:inherit}
 .xadd .linkb{background:none;border:0;padding:0;margin:0;color:var(--brand2);font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 /* ---- shared add-on: handbook, troubleshooting lab and video tutorials (from the 8/24 Elite Cloud Admin Lab) ---- */

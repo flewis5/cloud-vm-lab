@@ -54,4 +54,4 @@ footer{text-align:center;color:var(--mute);font-size:.85rem;padding:20px}
 #guide .more button:hover{border-color:var(--brand2)}
 #guide .more b{display:block;margin-bottom:4px}
 #guide .more span{color:var(--mute);font-size:.92rem}
-@media (max-width:480px){.topnav{gap:6px;padding:8px 10px}.topnav button{padding:6px 11px;min-height:36px;font-size:.9rem}}
+@media (max-width:480px){.topnav{gap:5px;padding:8px 8px}.topnav button{padding:6px 9px;min-height:36px;font-size:.86rem}}
