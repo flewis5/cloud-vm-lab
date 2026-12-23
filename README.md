@@ -11,6 +11,9 @@ It is written for people moving into infrastructure or cloud roles who don't get
 - A side-by-side table of what each provider calls the same thing
 - Flashcards and a short quiz to check you've understood it
 - Cost and security habits built in: budgets, locked-down ports, and clean-up
+- **Troubleshooting:** eighteen real faults, six for each cloud. Read the logs, the VM's settings, the network rules and who has access, pin the evidence, name the cause, then choose the fixes and watch the VM prove them
+- **Videos** that play in the page, with chapters, captions, a transcript and an optional voice-over: eight explainers, a walkthrough of the create wizard in each cloud's console, and a fix-it video for every troubleshooting case
+- **Handbook** for each cloud: consoles, commands, sizes, ports, disks, what you pay for, error messages, limits and playbooks, all searchable, to copy or download
 
 ## Full step-by-step guides
 
@@ -25,6 +28,10 @@ Want more detail? Each guide has 10 steps covering both the console and the CLI,
 Open `index.html` in any browser. No install needed.
 
 Or view it online with GitHub Pages: **Settings > Pages > Deploy from branch > main**.
+
+## Change it
+
+Edit the files in `src/`, then run `python3 build.py` to rebuild `index.html`. The guide's steps, flashcards and quiz are in `src/app.js`. The troubleshooting cases, videos and handbooks come from the [Cloud VM Lab](https://github.com/flewis5/multicloud-vm-lab), and the video, handbook and troubleshooting engines are shared by the 8/24 Elite labs.
 
 ## Keep costs at zero
 

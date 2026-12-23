@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloud VM Lab: Deploy a Virtual Machine on Azure, Google Cloud and AWS</title>
+<style>
+{{CSS}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Cloud VM Lab</h1>
+  <p>Deploy your first virtual machine on Azure, Google Cloud or AWS. Plain English, real steps, and the commands you would use day to day. Tick each step off as you go: your progress is saved in this browser.</p>
+</header>
+<nav class="topnav" id="topnav" role="tablist" aria-label="Sections">
+  <button role="tab" data-a="tab" data-t="guide">Guide</button>
+  <button role="tab" data-a="tab" data-t="trouble">Troubleshooting</button>
+  <button role="tab" data-a="tab" data-t="videos">Videos</button>
+  <button role="tab" data-a="tab" data-t="handbook">Handbook</button>
+</nav>
+<div id="view">
+<main id="guide">
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" data-c="azure" aria-selected="true">Microsoft Azure</button>
+    <button class="tab" role="tab" data-c="gcp" aria-selected="false">Google Cloud</button>
+    <button class="tab" role="tab" data-c="aws" aria-selected="false">AWS</button>
+  </div>
+
+  <div class="card">
+    <strong id="pname">Azure</strong> progress: <span id="ptext">0 of 0</span>
+    <div class="progress"><div class="bar" id="bar"></div></div>
+  </div>
+
+  <h2>Before you start</h2>
+  <div class="card tip">
+    <h3>What a VM actually is</h3>
+    <p>A virtual machine is a computer that runs on someone else's hardware. You choose how big it is (CPU and memory), which operating system it runs, what network it sits on, and who can connect to it. You pay for the time it runs and the disk it keeps.</p>
+  </div>
+  <div class="card warn">
+    <h3>Watch the bill</h3>
+    <p>Use the free tier or the smallest size, set a budget alert first, and <strong>delete everything at the end</strong>. A stopped VM can still charge you for its disk and public IP.</p>
+  </div>
+
+  <h2 id="stepsTitle">Steps</h2>
+  <div id="steps"></div>
+
+  <div class="card tip"><h3>Want the full walkthrough?</h3><p class="mute" style="margin:0">Detailed 10-step guides, with console and CLI routes for every stage: <a href="https://github.com/flewis5/cloud-vm-lab/blob/main/azure-vm-step-by-step.md">Azure</a>, <a href="https://github.com/flewis5/cloud-vm-lab/blob/main/aws-vm-step-by-step.md">AWS</a> and <a href="https://github.com/flewis5/cloud-vm-lab/blob/main/gcp-vm-step-by-step.md">Google Cloud</a>.</p></div>
+
+  <h2>Practise what you learnt</h2>
+  <div class="more">
+    <button data-a="tab" data-t="trouble"><b>Troubleshoot real faults</b><span>Eighteen real faults, six for each cloud: read the logs, find the cause, fix it.</span></button>
+    <button data-a="tab" data-t="videos"><b>Watch the videos</b><span>Explainers, a walkthrough of each create wizard, and a fix-it video for every case.</span></button>
+    <button data-a="tab" data-t="handbook"><b>Keep the handbook open</b><span>Commands, sizes, ports, error messages and playbooks for each cloud, all searchable.</span></button>
+  </div>
+
+  <h2>Same idea, different names</h2>
+  <div class="card" style="overflow-x:auto">
+    <table>
+      <tr><th>Concept</th><th>Azure</th><th>Google Cloud</th><th>AWS</th></tr>
+      <tr><td>Container for your stuff</td><td>Resource group</td><td>Project</td><td>Account (plus tags)</td></tr>
+      <tr><td>The VM</td><td>Virtual Machine</td><td>Compute Engine instance</td><td>EC2 instance</td></tr>
+      <tr><td>Private network</td><td>Virtual network (VNet)</td><td>VPC network</td><td>VPC</td></tr>
+      <tr><td>Firewall rules</td><td>Network security group</td><td>VPC firewall rules</td><td>Security group</td></tr>
+      <tr><td>Size</td><td>VM size (e.g. B1s)</td><td>Machine type (e.g. e2-micro)</td><td>Instance type (e.g. t3.micro)</td></tr>
+      <tr><td>Disk</td><td>Managed disk</td><td>Persistent disk</td><td>EBS volume</td></tr>
+      <tr><td>Safe admin access</td><td>Azure Bastion</td><td>IAP TCP forwarding</td><td>Session Manager</td></tr>
+      <tr><td>CLI</td><td><code>az</code></td><td><code>gcloud</code></td><td><code>aws</code></td></tr>
+    </table>
+  </div>
+
+  <h2>Flashcards: tap to reveal</h2>
+  <div class="grid" id="cards"></div>
+
+  <h2>Quick check</h2>
+  <div id="quiz"></div>
+</main>
+<div id="xview" hidden></div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<footer>Built by <a href="https://github.com/flewis5">Francis Lewis</a> to help people get hands-on with cloud infrastructure. Prices and free tiers change, so always check the provider's own pricing page.</footer>
+
+<script>
+{{JS}}
+</script>
+</body>
+</html>

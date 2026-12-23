@@ -1,0 +1,97 @@
+.xadd .mono{font-family:var(--mono);font-size:.92em}
+.xadd .muted{color:var(--mute);font-size:14px}
+.xadd .tabs .ic{width:18px;height:18px}
+.xadd .ic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.xadd .badge.ok{background:var(--okbg);color:var(--ok)}
+.xadd{max-width:1240px;margin:0 auto;padding:22px max(16px,env(safe-area-inset-right,0px)) 90px max(16px,env(safe-area-inset-left,0px))}
+.xadd .block{margin-bottom:24px}
+.xadd .panel{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:18px}
+.xadd .sub{color:var(--mute);font-size:15px;max-width:78ch;margin:6px 0 14px}
+.xadd .lede{font-size:17px;max-width:66ch;margin:10px 0 14px}
+.xadd .bhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.xadd .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.xadd .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.xadd .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.xadd .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.xadd .card h3{margin:0;font-size:17px}
+.xadd .card p{font-size:14.5px;color:var(--mute);margin:0}
+.xadd .card .row{margin-top:auto;padding-top:8px}
+.xadd button.b,.xadd a.b{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 13px;min-height:40px;cursor:pointer;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.xadd button.b:hover,.xadd a.b:hover{border-color:var(--brand2)}
+.xadd button.b.primary,.xadd a.b.primary{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.xadd button.b.acc{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+.xadd button.b.danger{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 45%,var(--line))}
+.xadd button.b.ghost{background:transparent}
+.xadd button.b.sm{min-height:34px;padding:4px 10px;font-size:14px}
+.xadd .chk{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:15px;cursor:pointer}
+.xadd .seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:9px;overflow:hidden;max-width:100%}
+.xadd .seg button{flex:1 1 auto;border:0;background:var(--bg);min-height:38px;padding:6px 12px;cursor:pointer;box-shadow:-1px 0 0 var(--line),0 -1px 0 var(--line)}
+.xadd .seg button.on{background:var(--brand);color:#fff;font-weight:600}
+.xadd .b .ic{width:16px;height:16px}
+.xadd .tnext .b{background:#16343a;color:#fff;border-color:#2b5158}
+.xadd .pill{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:650;padding:2px 9px;border-radius:999px;white-space:nowrap;background:var(--bg3);color:var(--ink)}
+.xadd .pill.ok{background:var(--okbg);color:var(--ok)}
+.xadd .pill.warn{background:var(--warnbg);color:var(--warn)}
+.xadd .pill.bad{background:var(--badbg);color:var(--bad)}
+.xadd .pill.info{background:var(--infobg);color:var(--info)}
+.xadd .status{font-size:14px;padding:8px 11px;border-radius:9px;background:var(--bg3);margin:8px 0}
+.xadd .status.ok{background:var(--okbg);color:var(--ok)}
+.xadd .status.warn{background:var(--warnbg);color:var(--warn)}
+.xadd .status.bad{background:var(--badbg);color:var(--bad)}
+.xadd .status.info{background:var(--infobg);color:var(--info)}
+.xadd .scroll{overflow-x:auto}
+.xadd .codehead{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap}
+.xadd .codehead b{font-size:13.5px}
+.xadd .helper .row select{width:auto;flex:1 1 140px}
+.xadd .notes{margin:8px 0 0;padding-left:18px;display:grid;gap:5px;font-size:14px}
+.xadd .connav i.bad{background:var(--badbg);color:var(--bad)}
+.xadd .connav i.warn{background:var(--warnbg);color:var(--warn)}
+.xadd .connav i.ok{background:var(--okbg);color:var(--ok)}
+.xadd .fld .msg.bad{color:var(--bad)}
+.xadd .fld .msg.warn{color:var(--warn)}
+.xadd .st.ok{background:var(--okbg);color:var(--ok)}
+.xadd .st.bad{background:var(--badbg);color:var(--bad)}
+.xadd .st.warn{background:var(--warnbg);color:var(--warn)}
+.xadd .fld.bad select,.xadd .fld.bad input{border-color:var(--bad)}
+.xadd .fld.warn select,.xadd .fld.warn input{border-color:var(--warn)}
+.xadd .log{list-style:none;margin:8px 0;padding:0;display:grid;gap:5px;font:13px/1.4 var(--mono)}
+.xadd .log li{display:flex;gap:8px}
+.xadd .log li::before{content:'›';color:var(--brand2)}
+.xadd .log li.done::before{content:'✓';color:var(--ok)}
+.xadd .checks{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.xadd .checks li{position:relative;padding:7px 9px 7px 32px;border-radius:9px;background:var(--card);border:1px solid var(--line);font-size:14px}
+.xadd .checks li::before{content:'';position:absolute;left:10px;top:11px;width:13px;height:13px;border-radius:50%;background:var(--bad)}
+.xadd .checks li.ok::before{background:var(--ok)}
+.xadd .checks li.warn::before{background:var(--warn)}
+.xadd .checks li small{display:block;color:var(--mute);font-size:13px}
+.xadd .objl li.ok::before{background:var(--ok);border-color:var(--ok)}
+.xadd .qo{display:block;width:100%;text-align:left;margin:6px 0;background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:9px 12px;min-height:44px;cursor:pointer;color:var(--ink)}
+.xadd .qo:hover{border-color:var(--brand2)}
+.xadd .qo.right{border-color:var(--ok);background:var(--okbg)}
+.xadd .qo.wrong{border-color:var(--bad);background:var(--badbg)}
+.xadd .qo:disabled{opacity:1;cursor:default}
+.xadd .quiz{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 12px;background:var(--card)}
+.xadd .quiz legend{font-weight:600;padding:0 4px}
+@media (max-width:900px){.xadd .two{grid-template-columns:minmax(0,1fr)}}
+.xadd .bxm b .ic{width:17px;height:17px;color:var(--brand2)}
+.xadd .bx-fig .bad{fill:var(--bad);font-weight:650}
+.xadd .bx-st .pill{white-space:normal;font-size:13px}
+.xadd .bxnext .b{justify-content:flex-start;text-align:left}
+.xadd .card h3 .ic{width:18px;height:18px;vertical-align:-3px;color:var(--brand2)}
+/* the guide's own extras for the add-on pages */
+.xadd h1{font-size:clamp(1.5rem,3.4vw,2rem);margin:0 0 6px;line-height:1.2}
+.xadd h2{font-size:1.25rem;margin:0 0 8px}
+.xadd h3{font-size:1.02rem;margin:14px 0 6px}
+.xadd input,.xadd select,.xadd textarea{color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}
+.pdot{display:inline-block;width:10px;height:10px;border-radius:3px;flex:none}
+.pdot.azure{background:var(--azure)}.pdot.gcp{background:var(--gcp)}.pdot.aws{background:var(--aws)}
+.xadd .vs-form .checks li::before{background:var(--ok)}
+.xadd .vs-form .checks li.warn::before{background:var(--warn)}
+.xadd pre{background:var(--term);color:var(--termink);border-radius:10px;padding:12px 14px;overflow-x:auto;font:13px/1.55 var(--mono);margin:8px 0;white-space:pre}
+.xadd code{font-family:var(--mono);overflow-wrap:anywhere}
+.xadd table{border-collapse:collapse;width:100%;font-size:14.5px}
+.xadd th{text-align:left;font-size:12.5px;color:var(--mute);font-weight:600;padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+.xadd td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+@media (max-width:600px){.xadd th,.xadd td{padding:6px 5px}}
+:where(.xadd) :is(button,input,select,textarea){font:inherit;color:inherit}
+.xadd .linkb{background:none;border:0;padding:0;margin:0;color:var(--brand2);font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
