@@ -2,6 +2,8 @@
 
 An interactive, beginner-friendly guide to deploying your first virtual machine on **Microsoft Azure**, **Google Cloud** and **AWS**.
 
+**Live:** [flewis5.github.io/cloud-vm-lab](https://flewis5.github.io/cloud-vm-lab/)
+
 It is written for people moving into infrastructure or cloud roles who don't get much hands-on time: service desk, 2nd/3rd line, or anyone curious. Every step has a plain-English explanation and the matching CLI command you would actually use day to day.
 
 ## What's inside
@@ -27,7 +29,7 @@ Want more detail? Each guide has 10 steps covering both the console and the CLI,
 
 Open `index.html` in any browser. No install needed.
 
-Or view it online with GitHub Pages: **Settings > Pages > Deploy from branch > main**.
+Or use it online at [flewis5.github.io/cloud-vm-lab](https://flewis5.github.io/cloud-vm-lab/).
 
 ## Change it
 
